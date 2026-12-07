@@ -4,28 +4,28 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>在 NetNewsWire 中安装 PocketRead</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FAF8F4' stroke='%23E2DDD3' stroke-width='3'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='-apple-system,BlinkMacSystemFont,sans-serif' font-size='34' font-weight='700' fill='%231A1918'%3EP%3C/text%3E%3C/svg%3E" />
-<meta http-equiv="refresh" content="0;url=netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Fdownload%2Fv1.0.0%2FPocketRead.nnwtheme.zip" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FFFFFF' stroke='%23D8D8DC' stroke-width='3'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='-apple-system,BlinkMacSystemFont,sans-serif' font-size='34' font-weight='700' fill='%23111113'%3EP%3C/text%3E%3C/svg%3E" />
+<meta http-equiv="refresh" content="0;url=netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip" />
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #FAF8F4;
-    --card: #FFFFFF;
-    --ink: #1A1918;
-    --muted: #6E6A63;
-    --line: rgba(28, 25, 21, 0.10);
+    --bg: #FFFFFF;
+    --card: #F5F5F7;
+    --ink: #111113;
+    --muted: #6E6E73;
+    --line: rgba(17, 17, 19, 0.10);
     --accent: #185EC2;
     --accent-ink: #FFFFFF;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #0B0B0D;
-      --card: #17171C;
-      --ink: #F4F2ED;
-      --muted: #98948C;
+      --bg: #000000;
+      --card: #111114;
+      --ink: #F5F5F7;
+      --muted: #98989D;
       --line: rgba(255, 255, 255, 0.12);
       --accent: #69A7FF;
-      --accent-ink: #0B0B0D;
+      --accent-ink: #000000;
     }
   }
   * { box-sizing: border-box; }
@@ -44,7 +44,7 @@
   .box {
     width: min(100%, 400px);
     padding: 28px 24px;
-    border-radius: 16px;
+    border-radius: 20px;
     background: var(--card);
     border: 1px solid var(--line);
     text-align: center;
@@ -70,7 +70,7 @@
     align-items: center;
     justify-content: center;
     padding: 11px 18px;
-    border-radius: 10px;
+    border-radius: 999px;
     font-size: 14px;
     font-weight: 600;
     text-decoration: none;
@@ -95,15 +95,15 @@
 <body>
   <main class="box">
     <h1>正在打开 NetNewsWire…</h1>
-    <p>如果没有自动弹出安装提示，请手动点击下方按钮，或直接下载压缩包导入。</p>
+    <p>如果没有自动弹出安装提示，请点击下方按钮，或下载最新压缩包手动导入。</p>
     <div class="actions">
-      <a class="btn btn-pri" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Fdownload%2Fv1.0.0%2FPocketRead.nnwtheme.zip">在 NetNewsWire 中打开</a>
-      <a class="btn btn-sec" href="https://github.com/fishyo/pocketread-nnw-theme/releases/download/v1.0.0/PocketRead.nnwtheme.zip" download>下载 PocketRead.nnwtheme.zip</a>
+      <a class="btn btn-pri" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">在 NetNewsWire 中打开</a>
+      <a class="btn btn-sec" href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketRead.nnwtheme.zip" download>下载最新版 PocketRead.nnwtheme.zip</a>
     </div>
     <a class="back" href="./">← 返回 PocketRead 预览页</a>
   </main>
   <script>
-    window.location.href = "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Fdownload%2Fv1.0.0%2FPocketRead.nnwtheme.zip";
+    window.location.href = "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip";
   </script>
 </body>
 </html>
