@@ -1,27 +1,29 @@
 # PocketRead
 
-干净、紧凑的 NetNewsWire 中英文阅读主题（A clean, compact CJK & English reading theme for NetNewsWire）。
+无缝融入 iOS 原生界面的 NetNewsWire 中英文阅读主题（A clean, compact CJK & English reading theme for NetNewsWire）。
 
 ![PocketRead Preview](screenshots/theme-preview.png)
 
 - **在线预览**：[中文](https://fishyo.github.io/pocketread-nnw-theme/) / [English](https://fishyo.github.io/pocketread-nnw-theme/en.html)
-- **一键安装**：[在 NetNewsWire 中打开](https://fishyo.github.io/pocketread-nnw-theme/install.html)
-- **直接下载**：[PocketRead.nnwtheme.zip (v1.0)](https://github.com/fishyo/pocketread-nnw-theme/releases/download/v1.0.0/PocketRead.nnwtheme.zip)
+- **一键安装**：[在 NetNewsWire 中打开](https://fishyo.github.io/pocketread-nnw-theme/install.html)（始终指向最新版）
+- **直接下载**：[PocketRead.nnwtheme.zip (Latest)](https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketRead.nnwtheme.zip)
 
-> 支持 iPhone、iPad 与 Mac。已在 iPhone 上测试，其他设备欢迎反馈问题或提交 PR。
+> 支持 iPhone、iPad 与 Mac。已装旧版在导入弹窗中选择 **Overwrite** 即可覆盖升级。
 
 ## 做了哪些调整
 
-- **顶格对齐，收紧段距**：不做首行两字缩进，统一顶格左对齐；中文段距 `0.35em`，英文段距 `0.48em`，行高 `1.64`。
-- **基准字号 1.07x**：在 NetNewsWire 传入的 `[[font-size]]` 上按 `1.07` 倍微调（默认约 `18.2px`），左右留白 `22px`，仍随系统动态字体缩放。
-- **正文粗体改用 Semibold 600**：把 `<b>` 和 `<strong>` 从默认 700 调为 600 半粗体，配合略深一阶的炭黑色，区分重点而不显厚重。
-- **纯白与纯黑原生衔接配色**：浅色用纯白底 `#FFFFFF`（与 iOS 原生导航栏一致）配炭灰字 `#5A5957`，深色用纯黑底 `#000000` 配柔白 `#DFDDD7`，并覆盖部分源站写死的暗色内联样式（如 `#333`），避免深色模式下字迹发暗。
-- **清理常见源站的多余空行**：折叠常见中文 RSS 源的空段落、连续 `<br>` 与空占位容器，并兼容 `.article-paragraph` 等非标段落结构。
-- **英文标题折行**：标题保持左对齐并启用 `text-wrap: pretty`，减少末行孤词。
+| 维度 | 调整内容 |
+| --- | --- |
+| **原生配色衔接** | 浅色用纯白 `#FFFFFF` 配炭灰 `#5A5957`，深色用 OLED 纯黑 `#000000` 配柔白 `#DFDDD7`，消除 iOS 顶部导航栏接缝色差；代码块 `#F5F5F7`、脚注 `#EBEBED`。 |
+| **顶格紧凑段距** | 去掉中文首行两字缩进，统一顶格左对齐；中文段距 `0.35em`、英文 `0.48em`，行高 `1.64`。 |
+| **动态字号 1.07x** | 在 `[[font-size]]` 基础上微调至 `1.07x`（默认约 `18.2px`），左右留白 `22px`，随系统动态字体缩放。 |
+| **Semibold 600 粗体** | 将 `<b>` / `<strong>` 从默认 700 调为 600 半粗体，区分重点而不厚重。 |
+| **源站样式清理** | 折叠常见中文 RSS 源的空段落、连续 `<br>` 与空容器，兼容 `.article-paragraph`；深色模式覆盖 `#333` / `#666` 等写死的暗色内联样式。 |
+| **英文标题折行** | 标题左对齐并启用 `text-wrap: pretty`，减少末行孤词。 |
 
 ## 手动安装
 
-1. 从 [Releases](https://github.com/fishyo/pocketread-nnw-theme/releases/latest) 下载 `PocketRead.nnwtheme.zip` 并解压得到 `PocketRead.nnwtheme`。
+1. 下载最新 [PocketRead.nnwtheme.zip](https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketRead.nnwtheme.zip) 并解压得到 `PocketRead.nnwtheme`。
 2. 在 iOS / iPadOS 上通过「共享」选择 **NetNewsWire** 导入，或在 macOS 上直接双击打开。
 3. 打开 NetNewsWire 设置 → **Article Theme** → 选择 **PocketRead**。
 
