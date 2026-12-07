@@ -1,6 +1,6 @@
 /*
  * PocketRead — iOS-First NetNewsWire Theme (Tuned for iPhone 17 / 402pt width)
- * Warm Paper Light + OLED Dark, Native iOS Sans-Serif, Comfortable Dynamic Type Scaling.
+ * Pure White Light + OLED Black Dark, Native iOS Sans-Serif, Comfortable Dynamic Type Scaling.
  */
 
 :root {
@@ -15,8 +15,8 @@
 	--body-line-height: 1.64;
 	--line-length: 36;
 
-	/* Warm Paper Light Palette */
-	--bg-color: #FAF8F4;
+	/* Pure White Light Palette (aligned with iOS native navigation bar) */
+	--bg-color: #FFFFFF;
 	--title-color: #1A1918;
 	--text-color: #5A5957;
 	--secondary-color: #72706D;
@@ -26,14 +26,14 @@
 	--divider-color: rgba(28, 25, 21, 0.10);
 	--quote-bg: rgba(28, 25, 21, 0.035);
 	--quote-border: rgba(24, 94, 194, 0.45);
-	--code-bg: #F1EDE5;
+	--code-bg: #F5F5F7;
 	--code-border: rgba(28, 25, 21, 0.08);
 	--code-color: #2A2520;
 	--chip-bg: rgba(28, 25, 21, 0.055);
 	--table-head-bg: rgba(28, 25, 21, 0.04);
 	--table-border: rgba(28, 25, 21, 0.12);
 	--system-message-color: #8C867D;
-	--footnote-bg: #E6E0D6;
+	--footnote-bg: #EBEBED;
 	--footnote-fg: #3C3731;
 	--footnote-active-bg: #185EC2;
 	--footnote-active-fg: #FFFFFF;
@@ -43,8 +43,8 @@
 
 @media (prefers-color-scheme: dark) {
 	:root {
-		/* OLED-Friendly Deep Dark Palette */
-		--bg-color: #0B0B0D;
+		/* OLED True Black Dark Palette (aligned with iOS native dark navigation bar) */
+		--bg-color: #000000;
 		--title-color: #F4F2ED;
 		--text-color: #DFDDD7;
 		--secondary-color: #B4B0A8;
@@ -64,7 +64,7 @@
 		--footnote-bg: #2A2A30;
 		--footnote-fg: #D8D6D0;
 		--footnote-active-bg: #69A7FF;
-		--footnote-active-fg: #0B0B0D;
+		--footnote-active-fg: #000000;
 		--popover-bg: #1A1A1F;
 		--popover-border: rgba(255, 255, 255, 0.16);
 	}
