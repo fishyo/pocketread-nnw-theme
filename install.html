@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>在 NetNewsWire 中安装 PocketRead</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FFFFFF' stroke='%23D8D8DC' stroke-width='3'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='-apple-system,BlinkMacSystemFont,sans-serif' font-size='34' font-weight='700' fill='%23111113'%3EP%3C/text%3E%3C/svg%3E" />
-<meta http-equiv="refresh" content="0;url=netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip" />
 <style>
   :root {
     color-scheme: light dark;
@@ -13,9 +12,7 @@
     --card: #F5F5F7;
     --ink: #111113;
     --muted: #6E6E73;
-    --line: rgba(17, 17, 19, 0.10);
-    --accent: #185EC2;
-    --accent-ink: #FFFFFF;
+    --line: rgba(17, 17, 19, 0.12);
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -23,9 +20,7 @@
       --card: #111114;
       --ink: #F5F5F7;
       --muted: #98989D;
-      --line: rgba(255, 255, 255, 0.12);
-      --accent: #69A7FF;
-      --accent-ink: #000000;
+      --line: rgba(255, 255, 255, 0.14);
     }
   }
   * { box-sizing: border-box; }
@@ -42,7 +37,7 @@
     -webkit-font-smoothing: antialiased;
   }
   .box {
-    width: min(100%, 400px);
+    width: min(100%, 420px);
     padding: 28px 24px;
     border-radius: 20px;
     background: var(--card);
@@ -69,15 +64,15 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 11px 18px;
-    border-radius: 999px;
+    padding: 10px 18px;
+    border-radius: 10px;
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 500;
     text-decoration: none;
   }
   .btn-pri {
-    background: var(--accent);
-    color: var(--accent-ink);
+    background: var(--ink);
+    color: var(--bg);
   }
   .btn-sec {
     color: var(--ink);
@@ -94,16 +89,25 @@
 </head>
 <body>
   <main class="box">
-    <h1>正在打开 NetNewsWire…</h1>
-    <p>如果没有自动弹出安装提示，请点击下方按钮，或下载最新压缩包手动导入。</p>
+    <h1 id="install-title">正在打开 NetNewsWire…</h1>
+    <p>如果没有自动弹出安装提示，请手动选择下方对应版本导入。</p>
     <div class="actions">
-      <a class="btn btn-pri" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">在 NetNewsWire 中打开</a>
-      <a class="btn btn-sec" href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketRead.nnwtheme.zip" download>下载最新版 PocketRead.nnwtheme.zip</a>
+      <a class="btn btn-pri" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">安装 PocketRead（纯白原生版）</a>
+      <a class="btn btn-sec" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketReadPaper.nnwtheme.zip">安装 PocketRead Paper（暖纸经典版）</a>
+      <a class="btn btn-sec" href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest" target="_blank" rel="noopener">前往 Releases 下载压缩包</a>
     </div>
     <a class="back" href="./">← 返回 PocketRead 预览页</a>
   </main>
   <script>
-    window.location.href = "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip";
+    const params = new URLSearchParams(window.location.search);
+    const isPaper = params.get("variant") === "paper";
+    const targetUrl = isPaper
+      ? "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketReadPaper.nnwtheme.zip"
+      : "netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip";
+    if (isPaper) {
+      document.getElementById("install-title").textContent = "正在安装 PocketRead Paper…";
+    }
+    window.location.href = targetUrl;
   </script>
 </body>
 </html>

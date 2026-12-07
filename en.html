@@ -26,8 +26,8 @@
   <main>
     <section class="wrap hero" id="showcase">
       <h1>A native-matched NetNewsWire reading theme</h1>
-      <p class="hero-sub">Pure white and true black surfaces meet the iOS navigation bar without a seam, paired with compact CJK and English typography and clean feed normalization.</p>
-      <a class="cta-primary" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">Install in NetNewsWire</a>
+      <p class="hero-sub">Available in two installable editions: Pure White &amp; True Black for seamless iOS navigation bar alignment, or classic Warm Paper, both with compact CJK and English typography.</p>
+      <a class="cta-primary" href="#install">Choose edition &amp; install</a>
     </section>
 
     <section class="wrap stage-section" aria-label="Live typography comparison">
@@ -40,8 +40,9 @@
             <button role="tab" aria-selected="false" onclick="switchCase('investigation')">Dark Fix</button>
           </div>
           <div class="segmented" role="radiogroup" aria-label="Preview appearance">
-            <button id="t-light" role="radio" aria-checked="true" onclick="setMode('light')">Light</button>
-            <button id="t-dark" role="radio" aria-checked="false" onclick="setMode('dark')">Dark</button>
+            <button id="t-light" role="radio" aria-checked="true" onclick="setMode('light')">Pure White</button>
+            <button id="t-paper" role="radio" aria-checked="false" onclick="setMode('paper')">Warm Paper</button>
+            <button id="t-dark" role="radio" aria-checked="false" onclick="setMode('dark')">True Black</button>
           </div>
         </div>
 
@@ -119,8 +120,8 @@
 
       <div class="feature-grid">
         <article class="feature-item">
-          <h3>Native white and OLED black alignment</h3>
-          <p>Light mode pairs pure white <code>#FFFFFF</code> with charcoal <code>#5A5957</code>; dark mode uses true black <code>#000000</code> with soft white <code>#DFDDD7</code> so the article meets the iOS navigation bar cleanly, with neutral <code>#F5F5F7</code> code blocks and <code>#EBEBED</code> footnote pills.</p>
+          <h3>Two editions: Pure White or Warm Paper</h3>
+          <p><strong>PocketRead</strong> uses pure white <code>#FFFFFF</code> and true black <code>#000000</code> to match the iOS navigation bar without a seam; <strong>PocketRead Paper</strong> keeps classic warm paper <code>#FAF8F4</code> and <code>#0B0B0D</code>. Install both side by side.</p>
         </article>
         <article class="feature-item">
           <h3>Flush-left paragraphs with tight rhythm</h3>
@@ -166,24 +167,42 @@
 
     <section class="wrap section" id="install">
       <div class="section-head">
-        <h2>Install and update</h2>
-        <p>Works on iPhone, iPad, and Mac. Links always pull the latest release package.</p>
+        <h2>Choose your edition</h2>
+        <p>Both editions have distinct ThemeIdentifiers so you can keep them installed together in NetNewsWire.</p>
       </div>
 
       <div class="install-grid">
-        <div class="install-panel">
-          <h3>One-click install</h3>
-          <p>Open this page on a device with NetNewsWire installed and tap below to import directly.</p>
-          <a class="cta-primary" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">Open in NetNewsWire</a>
-          <p class="install-note">Updating from an earlier release? Choose <strong>Overwrite</strong> when prompted to upgrade to v1.1.</p>
+        <div class="edition-list">
+          <div class="edition-row">
+            <div class="edition-meta">
+              <h3>PocketRead (Pure White)</h3>
+              <p>Light <code>#FFFFFF</code> / Dark <code>#000000</code>, seamless with the iOS navigation bar</p>
+            </div>
+            <div class="edition-actions">
+              <a class="cta-primary" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">Install</a>
+              <a class="text-action" href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketRead.nnwtheme.zip" download>Download .zip</a>
+            </div>
+          </div>
+
+          <div class="edition-row">
+            <div class="edition-meta">
+              <h3>PocketRead Paper (Warm Paper)</h3>
+              <p>Warm paper <code>#FAF8F4</code> / Deep dark <code>#0B0B0D</code>, soft editorial paper tone</p>
+            </div>
+            <div class="edition-actions">
+              <a class="cta-secondary" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketReadPaper.nnwtheme.zip">Install</a>
+              <a class="text-action" href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketReadPaper.nnwtheme.zip" download>Download .zip</a>
+            </div>
+          </div>
+          <p class="install-note">Updating an earlier PocketRead install? Choose <strong>Overwrite</strong> when prompted.</p>
         </div>
 
         <div class="install-panel">
           <h3>Manual install</h3>
           <ol class="install-steps">
-            <li>Download <a href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketRead.nnwtheme.zip" download>PocketRead.nnwtheme.zip</a> and unzip to get <code>PocketRead.nnwtheme</code>.</li>
+            <li>Download your preferred <code>.zip</code> archive on the left and unzip it.</li>
             <li>On iOS / iPadOS, use Share to open in <strong>NetNewsWire</strong>; on macOS, double-click to import.</li>
-            <li>In NetNewsWire Settings → <strong>Article Theme</strong>, select <strong>PocketRead</strong>.</li>
+            <li>In NetNewsWire Settings → <strong>Article Theme</strong>, select <strong>PocketRead</strong> or <strong>PocketRead Paper</strong>.</li>
           </ol>
         </div>
       </div>
@@ -291,14 +310,14 @@
 
     function setMode(mode) {
       const phone = document.getElementById('phone-preview');
-      const isDark = mode === 'dark';
-      if (isDark) {
-        phone.setAttribute('data-mode', 'dark');
+      if (mode === 'dark' || mode === 'paper') {
+        phone.setAttribute('data-mode', mode);
       } else {
         phone.removeAttribute('data-mode');
       }
-      document.getElementById('t-dark').setAttribute('aria-checked', String(isDark));
-      document.getElementById('t-light').setAttribute('aria-checked', String(!isDark));
+      document.getElementById('t-light').setAttribute('aria-checked', String(mode === 'light'));
+      document.getElementById('t-paper').setAttribute('aria-checked', String(mode === 'paper'));
+      document.getElementById('t-dark').setAttribute('aria-checked', String(mode === 'dark'));
     }
 
     if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {

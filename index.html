@@ -26,8 +26,8 @@
   <main>
     <section class="wrap hero" id="showcase">
       <h1>无缝融入 iOS 原生界面的 NetNewsWire 阅读主题</h1>
-      <p class="hero-sub">纯白与纯黑底色齐平顶部导航栏，收紧中文段距、减轻正文粗体并清理源站多余空行，让中英文长短文阅读都干净耐看。</p>
-      <a class="cta-primary" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">在 NetNewsWire 中安装</a>
+      <p class="hero-sub">提供纯白原生与暖纸经典双版本，可同时安装自由切换；收紧中文段距、减轻正文粗体并清理源站多余空行。</p>
+      <a class="cta-primary" href="#install">选择版本并安装</a>
     </section>
 
     <section class="wrap stage-section" aria-label="实时排版对比预览">
@@ -41,6 +41,7 @@
           </div>
           <div class="segmented" role="radiogroup" aria-label="切换预览明暗模式">
             <button id="t-light" role="radio" aria-checked="true" onclick="setMode('light')">纯白</button>
+            <button id="t-paper" role="radio" aria-checked="false" onclick="setMode('paper')">暖纸</button>
             <button id="t-dark" role="radio" aria-checked="false" onclick="setMode('dark')">纯黑</button>
           </div>
         </div>
@@ -119,8 +120,8 @@
 
       <div class="feature-grid">
         <article class="feature-item">
-          <h3>纯白与纯黑，齐平原生导航栏</h3>
-          <p>浅色采用纯白 <code>#FFFFFF</code> 配炭灰正文 <code>#5A5957</code>，深色采用 OLED 纯黑 <code>#000000</code> 配柔白 <code>#DFDDD7</code>，消除顶部导航栏接缝色差；代码块 <code>#F5F5F7</code> 与脚注 <code>#EBEBED</code> 同步调为干净浅灰。</p>
+          <h3>纯白原生与暖纸经典双版本</h3>
+          <p><strong>PocketRead</strong> 采用纯白 <code>#FFFFFF</code> 与 OLED 纯黑 <code>#000000</code>，无缝齐平 iOS 原生导航栏；<strong>PocketRead Paper</strong> 保留暖纸 <code>#FAF8F4</code> 与深黑 <code>#0B0B0D</code>，两版独立标识，可同时安装切换。</p>
         </article>
         <article class="feature-item">
           <h3>顶格左对齐，收紧段落节奏</h3>
@@ -166,24 +167,42 @@
 
     <section class="wrap section" id="install">
       <div class="section-head">
-        <h2>安装与更新</h2>
-        <p>支持 iPhone、iPad 与 Mac。一键链接始终指向最新版本，已安装旧版可直接覆盖更新。</p>
+        <h2>选择版本与安装</h2>
+        <p>两个版本拥有独立的 ThemeIdentifier，可同时导入 NetNewsWire，在设置中随时切换。</p>
       </div>
 
       <div class="install-grid">
-        <div class="install-panel">
-          <h3>一键唤起 NetNewsWire</h3>
-          <p>在已安装 NetNewsWire 的设备上点击下方按钮，系统会自动下载并提示导入主题包。</p>
-          <a class="cta-primary" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">在 NetNewsWire 中打开</a>
-          <p class="install-note">如果已装过旧版本，在弹窗中选择 <strong>Overwrite</strong> 即可更新至 v1.1。</p>
+        <div class="edition-list">
+          <div class="edition-row">
+            <div class="edition-meta">
+              <h3>PocketRead（纯白原生版）</h3>
+              <p>浅色 <code>#FFFFFF</code> / 深色 <code>#000000</code>，与 iOS 原生导航栏零色差</p>
+            </div>
+            <div class="edition-actions">
+              <a class="cta-primary" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketRead.nnwtheme.zip">一键安装</a>
+              <a class="text-action" href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketRead.nnwtheme.zip" download>下载 .zip</a>
+            </div>
+          </div>
+
+          <div class="edition-row">
+            <div class="edition-meta">
+              <h3>PocketRead Paper（暖纸经典版）</h3>
+              <p>浅色暖纸 <code>#FAF8F4</code> / 深色 <code>#0B0B0D</code>，柔和护眼纸张质感</p>
+            </div>
+            <div class="edition-actions">
+              <a class="cta-secondary" href="netnewswire://theme/add?url=https%3A%2F%2Fgithub.com%2Ffishyo%2Fpocketread-nnw-theme%2Freleases%2Flatest%2Fdownload%2FPocketReadPaper.nnwtheme.zip">一键安装</a>
+              <a class="text-action" href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketReadPaper.nnwtheme.zip" download>下载 .zip</a>
+            </div>
+          </div>
+          <p class="install-note">若已安装过旧版 PocketRead，在导入弹窗中选择 <strong>Overwrite</strong> 即可更新至 v1.1。</p>
         </div>
 
         <div class="install-panel">
-          <h3>手动下载导入</h3>
+          <h3>手动导入步骤</h3>
           <ol class="install-steps">
-            <li>下载最新 <a href="https://github.com/fishyo/pocketread-nnw-theme/releases/latest/download/PocketRead.nnwtheme.zip" download>PocketRead.nnwtheme.zip</a> 并解压得到 <code>PocketRead.nnwtheme</code>。</li>
+            <li>点击左侧「下载 .zip」获取所需版本的主题压缩包并解压。</li>
             <li>在 iOS / iPadOS 上通过「共享」选择 <strong>NetNewsWire</strong> 导入，或在 macOS 上直接双击打开。</li>
-            <li>打开 NetNewsWire 设置 → <strong>Article Theme</strong> → 选择 <strong>PocketRead</strong>。</li>
+            <li>打开 NetNewsWire 设置 → <strong>Article Theme</strong> → 选择 <strong>PocketRead</strong> 或 <strong>PocketRead Paper</strong>。</li>
           </ol>
         </div>
       </div>
@@ -291,14 +310,14 @@
 
     function setMode(mode) {
       const phone = document.getElementById('phone-preview');
-      const isDark = mode === 'dark';
-      if (isDark) {
-        phone.setAttribute('data-mode', 'dark');
+      if (mode === 'dark' || mode === 'paper') {
+        phone.setAttribute('data-mode', mode);
       } else {
         phone.removeAttribute('data-mode');
       }
-      document.getElementById('t-dark').setAttribute('aria-checked', String(isDark));
-      document.getElementById('t-light').setAttribute('aria-checked', String(!isDark));
+      document.getElementById('t-light').setAttribute('aria-checked', String(mode === 'light'));
+      document.getElementById('t-paper').setAttribute('aria-checked', String(mode === 'paper'));
+      document.getElementById('t-dark').setAttribute('aria-checked', String(mode === 'dark'));
     }
 
     if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
